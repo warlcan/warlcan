@@ -1,1 +1,1 @@
-- [Weather station](https://github.com/stars/warlcan/lists/weather-station-system)
+- [Weather station system](https://github.com/stars/warlcan/lists/weather-station-system)
