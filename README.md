@@ -1,1 +1,2 @@
 - [Weather station system](https://github.com/stars/warlcan/lists/weather-station-system)
+- [Turbine speed regulator](https://github.com/warlcan/pico-turbine-controller)
