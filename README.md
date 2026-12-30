@@ -1,2 +1,2 @@
 - [Weather station system](https://github.com/stars/warlcan/lists/weather-station-system) - low-power STM32L031F6P6 (Cortex-M0+) sensor node with ESP32/Go/Kotlin telemetry stack
-- [Blower speed regulator](https://github.com/warlcan/pico-blower-controller) -RP2040 (Cortex-M0+) 12V fan controller (C, Pico SDK, XL4015, MCP41050)
+- [Blower speed regulator](https://github.com/warlcan/pico-blower-controller) - RP2040 (Cortex-M0+) 12V fan controller (C, Pico SDK, XL4015, MCP41050)
